@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechnoSport - Главная</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+   
+</head>
+<body>
+
+    <header class="site-header">
+
+        <div class="top-bar">
+            <div class="container">
+
+                <div class="location-info">
+                    <i class="fas fa-map-marker-alt"></i> Москва и область
+                </div>
+
+                <nav class="top-nav">
+                    <a href="#">Магазины</a>
+                    <a href="#">Доставка и оплата</a>
+                    <a href="#">Сервисные центры</a>
+                    <a href="#">Бизнесу</a>
+                    <a href="#">Блог</a>
+                    <a href="#">Эфиры</a>
+                    <a href="#">restore:сообщество</a>
+                </nav>
+
+                <div class="user-actions">
+                    <a href="#">Где мой заказ?</a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="main-header">
+            <div class="container">
+
+                <div class="logo">
+                    restore:
+                </div>
+
+                <div class="search-bar">
+                    <input type="text" placeholder="Например, Смартфон Redmi A5, 3/64 ГБ, черн...">
+                    <button type="submit" class="search-button">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+
+                <nav class="main-nav">
+                    <a href="#" class="nav-item highlighted">Новинки</a>
+                    <a href="#" class="nav-item">Привилегии</a>
+                    <a href="#" class="nav-item special-offer">Подарочная карта</a>
+                    <a href="#" class="nav-item">Пополнение сервисов</a>
+                    <a href="#" class="nav-item">Акции</a>
+                </nav>
+
+                <div class="user-icons">
+                    <a href="#" class="icon-link">
+                        <i class="fas fa-user"></i>
+                    </a>
+
+                    <a href="#" class="icon-link">
+                        <i class="far fa-heart"></i>
+                    </a>
+
+                    <a href="#" class="icon-link">
+                        <i class="fas fa-shopping-cart"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="categories-bar">
+            <div class="container">
+
+                <nav class="categories-nav">
+
+                    <a href="#" class="category-item">Apple</a>
+
+                    <div class="dropdown">
+
+                        <a href="#" class="category-item">
+                            Смартфоны и гаджеты
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+
+                        <div class="dropdown-content">
+                            <a href="#">iPhone 16 Pro Max</a>
+                            <a href="#">iPhone 16 Pro</a>
+                            <a href="#">iPhone 16 Plus</a>
+                            <a href="#">iPhone 16</a>
+                            <a href="#">iPhone 15 Pro Max</a>
+                            <a href="#">iPhone 15 Pro</a>
+                            <a href="#">iPhone 15 Plus</a>
+                            <a href="#">iPhone 15</a>
+                            <a href="#">iPhone 14</a>
+                            <a href="#">iPhone SE</a>
+                        </div>
+
+                    </div><a href="#" class="category-item">Компьютеры и ноутбуки</a>
+                    <a href="#" class="category-item">ТВ, аудио и видео</a>
+                    <a href="#" class="category-item">Для дома</a>
+                    <a href="#" class="category-item">Красота и здоровье</a>
+                    <a href="#" class="category-item">Развлечения</a>
+                    <a href="#" class="category-item">Путешествия и спорт</a>
+                    <a href="#" class="category-item">Аксессуары</a>
+
+                    <a href="#" class="category-item">
+                        <i class="fas fa-th"></i> Сервисы
+                    </a>
+
+                </nav>
+
+            </div>
+        </div>
+
+        <div class="city-prompt">
+            <div class="container">
+                Ваш город Москва?
+                <a href="#" class="city-answer">Да</a> /
+                <a href="#" class="city-answer">Нет</a>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Здесь будет остальное содержимое страницы -->
+
+
+
+
+     <script src="scripts.js" defer></script>
+     <div id="cityModal" class="city-modal">
+    <div class="city-box">
+
+        <h2>Выберите ваш город</h2>
+
+        <input
+            type="text"
+            id="citySearch"
+            placeholder="🔍 Начните вводить город..."
+        >
+
+        <div id="cityList" class="city-list"></div>
+
+        <div id="cityConfirm" class="city-confirm">
+            <p id="selectedCity"></p>
+
+            <div class="confirm-buttons">
+                <button id="confirmBtn">Да</button>
+                <button id="cancelBtn">Выбрать другой</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div id="confirmModal" class="confirm-modal">
+
+    <div class="confirm-box">
+
+        <h3 id="confirmText"></h3>
+
+        <div class="confirm-buttons">
+
+            <button id="yesCity">
+                Да
+            </button>
+
+            <button id="noCity">
+                Нет
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</body>
+</html>
